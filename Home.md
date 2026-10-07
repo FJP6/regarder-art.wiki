@@ -1,0 +1,13 @@
+Welcome to the regarder-art wiki!
+[Parcours-Renaissance-italienne.md](https://github.com/user-attachments/files/33153483/Parcours-Renaissance-italienne.md)
+[_Footer.md](https://github.com/user-attachments/files/33153484/_Footer.md)
+[_Sidebar.md](https://github.com/user-attachments/files/33153485/_Sidebar.md)
+[Benozzo-Gozzoli.md](https://github.com/user-attachments/files/33153486/Benozzo-Gozzoli.md)
+[Cimabue.md](https://github.com/user-attachments/files/33153487/Cimabue.md)
+[Feuille-de-route.md](https://github.com/user-attachments/files/33153488/Feuille-de-route.md)
+[Fra-Angelico.md](https://github.com/user-attachments/files/33153489/Fra-Angelico.md)
+[Home.md](https://github.com/user-attachments/files/33153490/Home.md)
+[Images-et-credits.md](https://github.com/user-attachments/files/33153491/Images-et-credits.md)
+[Le-projet.md](https://github.com/user-attachments/files/33153492/Le-projet.md)
+[Lieux-et-musees.md](https://github.com/user-attachments/files/33153493/Lieux-et-musees.md)
+[Methode-editoriale.md](https://github.com/user-attachments/files/33153494/Methode-editoriale.md)
